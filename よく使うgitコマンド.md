@@ -24,7 +24,7 @@ git diff
 ```
 git diff --cached
 ```
-### リモートブランチ名の変更
+## リモートブランチ名の変更
 ```
 $ git branch -m 古いブランチ名 新しいブランチ名
 $ git push -u origin 現在のブランチ名      // $ git push -u origin HEAD とするとブランチ名を入力しなてもpushできるので便利です。
