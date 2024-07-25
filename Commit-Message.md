@@ -6,6 +6,21 @@
 - 分けられる機能が混ざっているコミットは分割してそれぞれの機能ごとのコミットを作成する
 - コミットを議論性の低い順番に並べ替える
 
+### [commitのつまみ食い](https://qiita.com/okmtz/items/62aa5a25f75b1754a861)
+mergeする際に特定のcommitのみを適用したい場合
+```
+git checkout a
+git cherry-pick Aのコミットid Bのコミットid
+```
+### [commitの統合](https://qiita.com/tsuuuuu_san/items/f708a9f7ea8ab8eb6945)
+複数のcommitを1つにまとめる
+指定するコミットidは、リベースしたいところの一つ前。
+```
+git rebase -i コミットid
+```
+
+### 
+
 ## Format
 `<type>: <subject>`
 
