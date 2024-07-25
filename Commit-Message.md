@@ -48,7 +48,7 @@ git commit --amend --no-config
 git commit --amend
 ```
 コードエディターが勝手に開くので、そこで編集する。  
-コードエディターを閉じる場合は`ctrl + w`
+コードエディターを閉じる場合は`command + w`
 
 
 参考:
