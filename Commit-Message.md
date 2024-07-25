@@ -1,3 +1,11 @@
+## commit messageの目的
+コードレビュー時に変更の履歴をレビュワーが追えるようにする。
+
+## 綺麗な履歴作り（[参考](https://moneyforward-dev.jp/entry/2015/11/30/reviewable-commit-log/)）
+- 同じ機能のコミットは一つのコミットに統合して冗長性を無くす
+- 分けられる機能が混ざっているコミットは分割してそれぞれの機能ごとのコミットを作成する
+- コミットを議論性の低い順番に並べ替える
+
 ## Format
 `<type>: <subject>`
 
@@ -25,6 +33,23 @@ feat: ユーザーが入力した文字列をテーブルに格納する機能�
 ## その他
 - レビュアーがPull Requestのコミット一覧を見たときに"ストーリー"が分かることを意識する
 - 基本的に一行コメントで細かくcommitする
+
+## よく使うコマンド
+### 通常
+```
+git commit -m "prefix: 機能を追加"
+```
+### stagingを直前のcommitに入れる
+```
+git commit --amend --no-config
+```
+### コミットメッセージを変更
+```
+git commit --amend
+```
+コードエディターが勝手に開くので、そこで編集する。  
+コードエディターを閉じる場合は`ctrl + w`
+
 
 参考:
 - https://qiita.com/konatsu_p/items/dfe199ebe3a7d2010b3e
