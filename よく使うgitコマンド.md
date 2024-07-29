@@ -30,3 +30,10 @@ $ git branch -m 古いブランチ名 新しいブランチ名
 $ git push -u origin 現在のブランチ名      // $ git push -u origin HEAD とするとブランチ名を入力しなてもpushできるので便利です。
 $ git push origin :リモートのブランチ名
 ```
+
+## commitの整形
+HEADから3つ分のcommitを整形（順番変えたり、commitを統合したり）. 
+gitLensを入れるとすごくやりやすくなる
+```
+git rebase -i HEAD~3
+```
