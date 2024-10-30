@@ -67,6 +67,10 @@ git commit --amend
 コードエディターを閉じる場合は`command + w`
 
 
+```
+git push --force-with-lease --force-if-includes origin HEAD
+```
+
 参考:
 - https://qiita.com/konatsu_p/items/dfe199ebe3a7d2010b3e
 - https://zenn.dev/itosho/articles/git-commit-message-2023
